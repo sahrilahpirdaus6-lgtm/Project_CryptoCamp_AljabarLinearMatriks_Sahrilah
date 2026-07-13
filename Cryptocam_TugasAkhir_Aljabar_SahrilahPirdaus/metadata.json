@@ -1,0 +1,6 @@
+{
+  "name": "CryptoCam",
+  "description": "Aplikasi enkripsi dan dekripsi piksel gambar menggunakan matriks Hill Cipher (Aljabar Linear).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
